@@ -1,2 +1,3 @@
-# ea-generator-info
-Information page for the EA Generator project. Website: https://eagen.ohnout.cz
+# EA Generator
+Public information page for the EA Generator project.
+Project website: https://eagen.ohnout.cz
